@@ -1,0 +1,28 @@
+.\tailwindcss.exe -i input.css -o output.css --minify
+input.css
+│
+├── @tailwind base;        → Reset navigateur (normalize)
+├── @tailwind components;  → Classes composants personnalisés
+└── @tailwind utilities;   → Toutes les classes utilitaires (flex, text-xl...)
+         │
+         ▼ CLI compile
+
+output.css  ← fichier final que tu lies dans ton HTML
+// Schema::create('tags', function(Blueprint $table){
+        //     $table->id();
+        //     $table->string('name');
+        //     $table->timestamps();
+        // });
+        //$table->unsignedBigInteger('tag_id');
+            //$table->foreign('tag_id')->references('id')->on('tags')->onDelete('cascade');
+
+
+ // Schema::create('profiles', function(Blueprint $table){
+        //     $table->id();
+        //     $table->text('bio');
+        //     $table->timestamps();
+        //     $table->unsignedBigInteger('user_id');
+        //     $table->foreign('user_id')->references('id')->on('users')->onDelete('cascade');
+
+
+        // });
